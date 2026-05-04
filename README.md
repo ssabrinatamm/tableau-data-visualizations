@@ -19,4 +19,7 @@ Here is the link to my Tableau Public account: https://public.tableau.com/app/pr
 ### 4. Ad Campaign 
 
 
-### 5. Sales Performance (Capstone for 
+### 5. Sales Performance (Capstone for MKT 178 Data Storytelling class) 
+
+
+### 6. Superstore Data Visualization 
